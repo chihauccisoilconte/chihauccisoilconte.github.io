@@ -5,7 +5,6 @@ sidebar_link: true
 
 ---
 
-<p>I am part of an informal research group called <a href="{{ '/mutant.html' | relative_url }}">Mutant</a>.</p>
 
 
 
@@ -63,6 +62,8 @@ Sept 2020 - Oct 2021 - Padua (IT)
 
 </p>
 
+
+<p>I started an informal research group called <a href="{{ '/mutant.html' | relative_url }}">Mutant</a>.</p>
 
 <p><font size="4"> <b> Publications</b> </font> </p>
 

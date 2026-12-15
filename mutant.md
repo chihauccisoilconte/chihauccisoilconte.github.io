@@ -52,8 +52,6 @@ Over years of research, artistic practice and working with others, a network of 
 
 <h2>Publications</h2>
 
-<p>Publications since joining HKUST(GZ) in July 2024.</p>
-
 <h3>Journal Publications</h3>
 
 <p>
