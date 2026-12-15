@@ -8,7 +8,7 @@ sidebar_link: false
 
 **Mutable Unbound Technologies for Art, Networks and Transformation**
 
-Over years of research, artistic practice and working with others, a network of students, artists, designers and researchers gradually emerged around shared interests and collaborative projects. These relationships grew into an informal research collective I call MUTANT. Working across interaction design, media arts and computer science, we explore technology through creative practice, making and prototyping open, adaptable technologies for new forms of expression and collective experience, while considering their social, cultural and environmental impact.
+Through my role as Assistant Professor of Practice at the Hong Kong University of Science and Technology (Guangzhou), I have developed a more sustained research practice, working with students, artists, designers and fellow researchers. From these ongoing collaborations, an informal research group has gradually emerged, which I call MUTANT. Working across interaction design, media arts and computer science, we explore technology through creative practice, making and prototyping open, adaptable technologies for new forms of expression and collective experience, while considering their social, cultural and environmental impact.
 
 - Experimental musical instruments and sonic interaction
 - Open-source technologies, hacking and repair
