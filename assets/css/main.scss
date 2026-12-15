@@ -5,8 +5,73 @@
 
 @import "hydeout";
 
+#sidebar-nav-links > .sidebar-research-links {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.3em;
+  white-space: nowrap;
+}
+
+.mutant-tabs {
+  margin: 2rem 0;
+
+  .mutant-tab-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    border-bottom: 1px solid $border-color;
+    margin-bottom: 1.5rem;
+  }
+
+  [hidden] { display: none; }
+
+  [role="tab"] {
+    padding: 0.65rem 0;
+    margin: 0;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    box-shadow: none;
+    cursor: pointer;
+  }
+
+  [role="tab"][aria-selected="true"] {
+    color: $link-color;
+    border-bottom-color: currentColor;
+    font-weight: bold;
+  }
+
+  [role="tab"]:hover { color: $link-color; }
+
+  [role="tab"]:focus-visible, [role="tabpanel"]:focus-visible {
+    outline: 2px solid $link-color;
+    outline-offset: 4px;
+  }
+}
+
 .home #rig + p {
   margin-top: 1.5rem;
+}
+
+.mutant-project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding: 0;
+  margin: 1.5rem 0;
+  list-style: none;
+
+  li { margin: 0; }
+
+
+}
+
+@media (max-width: 480px) {
+  .mutant-project-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 #sidebar .language-switcher {

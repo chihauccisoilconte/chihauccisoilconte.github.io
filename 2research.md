@@ -5,6 +5,7 @@ sidebar_link: true
 
 ---
 
+<p>I am part of an informal research group called <a href="{{ '/mutant.html' | relative_url }}">Mutant</a>.</p>
 
 
 
@@ -99,6 +100,12 @@ Journal of Ubiquitous Music <br> <a href="https://periodicos.ufes.br/j-ubimus" t
 
 
 <p><font size="3.5"> <b>Full papers in conference proceedings</b> </font> </p>
+
+<p>
+2026 - <b>Lithic Reverie: Sounding Extraction through Concrete Sonification</b><br>
+AQ Zhang, N Merendino, C von Chamier-Waite <br>
+Proceedings of the SIGGRAPH Asia 2026 Art Papers <br> DOI: <a href="https://doi.org/10.1145/3829215.3843685" target="_blank">10.1145/3829215.3843685</a>
+</p>
 
 <p>
 2026 - <b>The Obstruction Manual: Insights on Sharing Instrument Design Knowledge for Active Learning</b><br>

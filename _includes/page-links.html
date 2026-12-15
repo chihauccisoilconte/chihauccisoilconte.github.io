@@ -6,8 +6,16 @@
 {% for node in pages_list %}
   {% if node.title != null %}
     {% if node.sidebar_link %}
+      {% if node.url == '/2research.html' %}
+      <div class="sidebar-research-links">
+        <a class="page-link{% if page.url == node.url %} active{% endif %}" href="{{ node.url | relative_url }}"{% if page.url == node.url %} aria-current="page"{% endif %}>{{ node.title }}</a>
+        <span aria-hidden="true"> / </span>
+        <a class="page-link{% if page.url == '/mutant.html' %} active{% endif %}" href="{{ '/mutant.html' | relative_url }}"{% if page.url == '/mutant.html' %} aria-current="page"{% endif %}>Mutant Group</a>
+      </div>
+      {% else %}
       <a class="page-link {% if page.url == node.url %} active{% endif %}"
           href="{{ site.baseurl }}{{ node.url }}">{{ node.title }}</a>
+      {% endif %}
     {% endif %}
   {% endif %}
 {% endfor %}

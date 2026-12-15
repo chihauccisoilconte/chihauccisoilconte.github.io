@@ -19,6 +19,13 @@
       "description": "Research by Nicolò Merendino on sustainable design, digital fabrication, and networked musical interfaces, with publications and teaching at HKUST(GZ).",
       "sitemap": true
     },
+    "/mutant.html": {
+      "title": "MUTANT — Informal Research Collective | Nicolò Merendino",
+      "description": "MUTANT is an informal research collective exploring open technologies, experimental musical instruments, sustainability, and collective creative practice.",
+      "sitemap": true,
+      "image": "/img/mutant-logo.svg",
+      "image_alt": "MUTANT logo"
+    },
     "/3about.html": {
       "title": "About Nicolò Merendino | Designer & Researcher",
       "description": "Meet Nicolò Merendino, also known as Chi ha ucciso il Conte?: interaction designer, digital fabrication practitioner, researcher, and educator in Guangzhou.",
